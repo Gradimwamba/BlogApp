@@ -1,0 +1,18 @@
+/* START : header media query */
+@media screen and (max-width: 900px){
+    .header__menu-mobile{
+        display: block;
+    }
+
+    .header__menu,
+    .header__auth{
+        display: none;
+    }
+}
+
+/* END : header media query */
+
+/* START : hero media queries */
+
+
+/* END : hero media queries */
